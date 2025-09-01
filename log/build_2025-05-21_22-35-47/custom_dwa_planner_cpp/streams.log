@@ -1,0 +1,77 @@
+[0.037s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake /home/rohmxx/Documents/dwa_nonholonomic/dwa_planner -DCMAKE_INSTALL_PREFIX=/home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp
+[0.154s] -- The C compiler identification is GNU 11.4.0
+[0.248s] -- The CXX compiler identification is GNU 11.4.0
+[0.261s] -- Detecting C compiler ABI info
+[0.377s] -- Detecting C compiler ABI info - done
+[0.385s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.386s] -- Detecting C compile features
+[0.387s] -- Detecting C compile features - done
+[0.390s] -- Detecting CXX compiler ABI info
+[0.517s] -- Detecting CXX compiler ABI info - done
+[0.526s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.526s] -- Detecting CXX compile features
+[0.527s] -- Detecting CXX compile features - done
+[0.534s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.787s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.986s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[1.084s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.098s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.118s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.144s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.179s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.267s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.273s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.458s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.528s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.603s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.624s] -- Looking for pthread.h
+[1.731s] -- Looking for pthread.h - found
+[1.733s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.857s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.858s] -- Found Threads: TRUE  
+[1.942s] -- Found geometry_msgs: 4.8.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.962s] -- Found nav_msgs: 4.8.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.989s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.017s] -- Found tf2_ros: 0.25.12 (/opt/ros/humble/share/tf2_ros/cmake)
+[2.193s] -- Found visualization_msgs: 4.8.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[2.234s] -- Found tf2_geometry_msgs: 0.25.12 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[2.272s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[2.274s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[2.275s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.289s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.444s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.444s] -- Configured cppcheck include dirs: 
+[2.444s] -- Configured cppcheck exclude dirs and/or files: 
+[2.450s] -- Added test 'lint_cmake' to check CMake code style
+[2.451s] -- Added test 'uncrustify' to check C / C++ code style
+[2.451s] -- Configured uncrustify additional arguments: 
+[2.451s] -- Added test 'xmllint' to check XML markup files
+[2.452s] -- Configuring done
+[2.475s] -- Generating done
+[2.485s] -- Build files have been written to: /home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp
+[2.515s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake /home/rohmxx/Documents/dwa_nonholonomic/dwa_planner -DCMAKE_INSTALL_PREFIX=/home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp
+[2.516s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp -- -j12 -l12
+[2.627s] [ 50%] [32mBuilding CXX object CMakeFiles/dwa_planner.dir/src/dwa_planner.cpp.o[0m
+[20.026s] [100%] [32m[1mLinking CXX executable dwa_planner[0m
+[20.709s] [100%] Built target dwa_planner
+[20.724s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp -- -j12 -l12
+[20.726s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp
+[20.735s] -- Install configuration: ""
+[20.735s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/lib/custom_dwa_planner_cpp/dwa_planner
+[20.741s] -- Set runtime path of "/home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/lib/custom_dwa_planner_cpp/dwa_planner" to ""
+[20.741s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/ament_index/resource_index/package_run_dependencies/custom_dwa_planner_cpp
+[20.741s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/ament_index/resource_index/parent_prefix_path/custom_dwa_planner_cpp
+[20.742s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/environment/ament_prefix_path.sh
+[20.742s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/environment/ament_prefix_path.dsv
+[20.742s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/environment/path.sh
+[20.742s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/environment/path.dsv
+[20.742s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/local_setup.bash
+[20.743s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/local_setup.sh
+[20.743s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/local_setup.zsh
+[20.743s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/local_setup.dsv
+[20.743s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/package.dsv
+[20.743s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/ament_index/resource_index/packages/custom_dwa_planner_cpp
+[20.744s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/cmake/custom_dwa_planner_cppConfig.cmake
+[20.744s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/cmake/custom_dwa_planner_cppConfig-version.cmake
+[20.744s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/package.xml
+[20.747s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp

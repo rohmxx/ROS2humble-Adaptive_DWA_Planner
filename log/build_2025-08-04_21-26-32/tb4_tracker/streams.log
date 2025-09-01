@@ -1,0 +1,11 @@
+[0.030s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker -- -j12 -l12
+[0.084s] [35m[1mConsolidate compiler generated dependencies of target tb4_tracker[0m
+[0.111s] [ 50%] [32mBuilding CXX object CMakeFiles/tb4_tracker.dir/src/tb4_tracker.cpp.o[0m
+[2.343s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:[m[K In member function ‘[01m[Kvoid RobotMovementTracker::goal_status_callback(action_msgs::msg::GoalStatusArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[2.343s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:44:78:[m[K [01;31m[Kerror: [m[K‘[01m[KSTATUS_ACTIVE[m[K’ is not a member of ‘[01m[Kaction_msgs::msg::GoalStatus[m[K’ {aka ‘[01m[Kaction_msgs::msg::GoalStatus_<std::allocator<void> >[m[K’}
+[2.343s]    44 |             if (!tracking_ && status.status == action_msgs::msg::GoalStatus::[01;31m[KSTATUS_ACTIVE[m[K)
+[2.344s]       |                                                                              [01;31m[K^~~~~~~~~~~~~[m[K
+[5.167s] gmake[2]: *** [CMakeFiles/tb4_tracker.dir/build.make:76: CMakeFiles/tb4_tracker.dir/src/tb4_tracker.cpp.o] Error 1
+[5.167s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/tb4_tracker.dir/all] Error 2
+[5.167s] gmake: *** [Makefile:146: all] Error 2
+[5.170s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker -- -j12 -l12

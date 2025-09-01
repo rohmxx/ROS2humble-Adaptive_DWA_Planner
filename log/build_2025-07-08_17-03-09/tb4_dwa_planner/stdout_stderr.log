@@ -1,0 +1,9 @@
+[35m[1mConsolidate compiler generated dependencies of target dwa_planner[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/dwa_planner.dir/src/dwa_planner.cpp.o[0m
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:[m[K In member function ‘[01m[Kstd::pair<double, double> DWALocalPlanner::get_best_path()[m[K’:
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:203:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kcheck_for_collisions[m[K’ was not declared in this scope
+  203 |                 double collision_eval = [01;31m[Kcheck_for_collisions[m[K(trajectory);
+      |                                         [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/dwa_planner.dir/build.make:76: CMakeFiles/dwa_planner.dir/src/dwa_planner.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/dwa_planner.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

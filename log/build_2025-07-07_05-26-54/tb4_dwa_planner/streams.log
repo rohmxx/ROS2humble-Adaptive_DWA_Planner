@@ -1,0 +1,29 @@
+[0.049s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner -- -j12 -l12
+[0.184s] [ 50%] [32mBuilding CXX object CMakeFiles/dwa_planner.dir/src/dwa_planner.cpp.o[0m
+[9.454s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:[m[K In member function ‘[01m[Kdouble DWALocalPlanner::check_for_collisions(const std::vector<DWALocalPlanner::Pose2D>&)[m[K’:
+[9.455s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:156:5:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+[9.455s]   156 |     [01;35m[K}[m[K
+[9.455s]       |     [01;35m[K^[m[K
+[18.003s] [100%] [32m[1mLinking CXX executable dwa_planner[0m
+[19.071s] [100%] Built target dwa_planner
+[19.090s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner -- -j12 -l12
+[19.092s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner
+[19.105s] -- Install configuration: ""
+[19.105s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/lib/tb4_dwa_planner/dwa_planner
+[19.119s] -- Set runtime path of "/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/lib/tb4_dwa_planner/dwa_planner" to ""
+[19.119s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/ament_index/resource_index/package_run_dependencies/tb4_dwa_planner
+[19.119s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/ament_index/resource_index/parent_prefix_path/tb4_dwa_planner
+[19.119s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/environment/ament_prefix_path.sh
+[19.119s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/environment/ament_prefix_path.dsv
+[19.119s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/environment/path.sh
+[19.120s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/environment/path.dsv
+[19.120s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/local_setup.bash
+[19.120s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/local_setup.sh
+[19.120s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/local_setup.zsh
+[19.120s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/local_setup.dsv
+[19.120s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/package.dsv
+[19.121s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/ament_index/resource_index/packages/tb4_dwa_planner
+[19.121s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/cmake/tb4_dwa_plannerConfig.cmake
+[19.121s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/cmake/tb4_dwa_plannerConfig-version.cmake
+[19.121s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/package.xml
+[19.125s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner

@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/tb4_asldwa.dir/src/tb4_asldwa.cpp.o[0m
+[100%] [32m[1mLinking CXX executable tb4_asldwa[0m
+[100%] Built target tb4_asldwa
+-- Install configuration: ""
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/lib/tb4_asldwa/tb4_asldwa
+-- Set runtime path of "/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/lib/tb4_asldwa/tb4_asldwa" to ""
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/ament_index/resource_index/package_run_dependencies/tb4_asldwa
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/ament_index/resource_index/parent_prefix_path/tb4_asldwa
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/environment/ament_prefix_path.sh
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/environment/ament_prefix_path.dsv
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/environment/path.sh
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/environment/path.dsv
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/local_setup.bash
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/local_setup.sh
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/local_setup.zsh
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/local_setup.dsv
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/package.dsv
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/ament_index/resource_index/packages/tb4_asldwa
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/cmake/tb4_asldwaConfig.cmake
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/cmake/tb4_asldwaConfig-version.cmake
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/package.xml

@@ -1,0 +1,22 @@
+[0.037s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle -- -j12 -l12
+[0.152s] [100%] Built target tb4_obstacle
+[0.197s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle -- -j12 -l12
+[0.200s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle
+[0.218s] -- Install configuration: ""
+[0.220s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/lib/tb4_obstacle/tb4_obstacle
+[0.220s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/ament_index/resource_index/package_run_dependencies/tb4_obstacle
+[0.220s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/ament_index/resource_index/parent_prefix_path/tb4_obstacle
+[0.221s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/environment/ament_prefix_path.sh
+[0.221s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/environment/ament_prefix_path.dsv
+[0.221s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/environment/path.sh
+[0.221s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/environment/path.dsv
+[0.222s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/local_setup.bash
+[0.222s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/local_setup.sh
+[0.222s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/local_setup.zsh
+[0.223s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/local_setup.dsv
+[0.223s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.dsv
+[0.224s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/ament_index/resource_index/packages/tb4_obstacle
+[0.224s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/cmake/tb4_obstacleConfig.cmake
+[0.224s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/cmake/tb4_obstacleConfig-version.cmake
+[0.226s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.xml
+[0.261s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle

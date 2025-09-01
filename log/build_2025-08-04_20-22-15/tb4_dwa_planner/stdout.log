@@ -1,0 +1,3 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/dwa_planner.dir/src/dwa_planner.cpp.o[0m
+[100%] [32m[1mLinking CXX executable dwa_planner[0m
+[100%] Built target dwa_planner

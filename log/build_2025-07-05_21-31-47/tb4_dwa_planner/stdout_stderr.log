@@ -1,0 +1,5 @@
+[35m[1mConsolidate compiler generated dependencies of target dwa_planner[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/dwa_planner.dir/src/dwa_planner.cpp.o[0m
+gmake[2]: *** [CMakeFiles/dwa_planner.dir/build.make:76: CMakeFiles/dwa_planner.dir/src/dwa_planner.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/dwa_planner.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

@@ -1,0 +1,360 @@
+[0.094s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.094s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x70c251339540>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x70c2512c29e0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x70c2512c29e0>>, mixin_verb=('build',))
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.250s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/rohmxx/Documents/dwa_nonholonomic'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_asldwa) by extensions ['ignore', 'ignore_ament_install']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_asldwa) by extension 'ignore'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_asldwa) by extension 'ignore_ament_install'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_asldwa) by extensions ['colcon_pkg']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_asldwa) by extension 'colcon_pkg'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_asldwa) by extensions ['colcon_meta']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_asldwa) by extension 'colcon_meta'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_asldwa) by extensions ['ros']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_asldwa) by extension 'ros'
+[0.262s] DEBUG:colcon.colcon_core.package_identification:Package 'tb4_asldwa' with type 'ros.ament_cmake' and name 'tb4_asldwa'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_dwa_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_dwa_planner) by extension 'ignore'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_dwa_planner) by extension 'ignore_ament_install'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_dwa_planner) by extensions ['colcon_pkg']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_dwa_planner) by extension 'colcon_pkg'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_dwa_planner) by extensions ['colcon_meta']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_dwa_planner) by extension 'colcon_meta'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_dwa_planner) by extensions ['ros']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_dwa_planner) by extension 'ros'
+[0.263s] DEBUG:colcon.colcon_core.package_identification:Package 'tb4_dwa_planner' with type 'ros.ament_cmake' and name 'tb4_dwa_planner'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_motion) by extensions ['ignore', 'ignore_ament_install']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_motion) by extension 'ignore'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_motion) by extension 'ignore_ament_install'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_motion) by extensions ['colcon_pkg']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_motion) by extension 'colcon_pkg'
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_motion) by extensions ['colcon_meta']
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_motion) by extension 'colcon_meta'
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_motion) by extensions ['ros']
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_motion) by extension 'ros'
+[0.265s] DEBUG:colcon.colcon_core.package_identification:Package 'tb4_motion' with type 'ros.ament_cmake' and name 'tb4_motion'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_obstacle) by extensions ['ignore', 'ignore_ament_install']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_obstacle) by extension 'ignore'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_obstacle) by extension 'ignore_ament_install'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_obstacle) by extensions ['colcon_pkg']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_obstacle) by extension 'colcon_pkg'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_obstacle) by extensions ['colcon_meta']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_obstacle) by extension 'colcon_meta'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_obstacle) by extensions ['ros']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_obstacle) by extension 'ros'
+[0.266s] DEBUG:colcon.colcon_core.package_identification:Package 'tb4_obstacle' with type 'ros.ament_cmake' and name 'tb4_obstacle'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_tracker) by extensions ['ignore', 'ignore_ament_install']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_tracker) by extension 'ignore'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_tracker) by extension 'ignore_ament_install'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_tracker) by extensions ['colcon_pkg']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_tracker) by extension 'colcon_pkg'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_tracker) by extensions ['colcon_meta']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_tracker) by extension 'colcon_meta'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_tracker) by extensions ['ros']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(tb4_tracker) by extension 'ros'
+[0.267s] DEBUG:colcon.colcon_core.package_identification:Package 'tb4_tracker' with type 'ros.ament_cmake' and name 'tb4_tracker'
+[0.267s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.267s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.267s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.267s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.267s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.294s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 5 installed packages in /home/rohmxx/Documents/dwa_nonholonomic/install
+[0.295s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 15 installed packages in /home/rohmxx/turtlebot4_ws/install
+[0.296s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 16 installed packages in /home/rohmxx/turtlebot3_ws/install
+[0.298s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 420 installed packages in /opt/ros/humble
+[0.299s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_asldwa' build argument 'cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_asldwa' build argument 'cmake_target' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_asldwa' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_asldwa' build argument 'cmake_clean_cache' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_asldwa' build argument 'cmake_clean_first' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_asldwa' build argument 'cmake_force_configure' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_asldwa' build argument 'ament_cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_asldwa' build argument 'catkin_cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_asldwa' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.342s] DEBUG:colcon.colcon_core.verb:Building package 'tb4_asldwa' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_asldwa', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa', 'merge_install': False, 'path': '/home/rohmxx/Documents/dwa_nonholonomic/tb4_asldwa', 'symlink_install': False, 'test_result_base': None}
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_dwa_planner' build argument 'cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_dwa_planner' build argument 'cmake_target' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_dwa_planner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_dwa_planner' build argument 'cmake_clean_cache' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_dwa_planner' build argument 'cmake_clean_first' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_dwa_planner' build argument 'cmake_force_configure' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_dwa_planner' build argument 'ament_cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_dwa_planner' build argument 'catkin_cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'tb4_dwa_planner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.342s] DEBUG:colcon.colcon_core.verb:Building package 'tb4_dwa_planner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner', 'merge_install': False, 'path': '/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner', 'symlink_install': False, 'test_result_base': None}
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_motion' build argument 'cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_motion' build argument 'cmake_target' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_motion' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_motion' build argument 'cmake_clean_cache' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_motion' build argument 'cmake_clean_first' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_motion' build argument 'cmake_force_configure' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_motion' build argument 'ament_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_motion' build argument 'catkin_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_motion' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.343s] DEBUG:colcon.colcon_core.verb:Building package 'tb4_motion' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion', 'merge_install': False, 'path': '/home/rohmxx/Documents/dwa_nonholonomic/tb4_motion', 'symlink_install': False, 'test_result_base': None}
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_obstacle' build argument 'cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_obstacle' build argument 'cmake_target' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_obstacle' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_obstacle' build argument 'cmake_clean_cache' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_obstacle' build argument 'cmake_clean_first' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_obstacle' build argument 'cmake_force_configure' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_obstacle' build argument 'ament_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_obstacle' build argument 'catkin_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'tb4_obstacle' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.343s] DEBUG:colcon.colcon_core.verb:Building package 'tb4_obstacle' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle', 'merge_install': False, 'path': '/home/rohmxx/Documents/dwa_nonholonomic/tb4_obstacle', 'symlink_install': False, 'test_result_base': None}
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'tb4_tracker' build argument 'cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'tb4_tracker' build argument 'cmake_target' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'tb4_tracker' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'tb4_tracker' build argument 'cmake_clean_cache' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'tb4_tracker' build argument 'cmake_clean_first' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'tb4_tracker' build argument 'cmake_force_configure' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'tb4_tracker' build argument 'ament_cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'tb4_tracker' build argument 'catkin_cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'tb4_tracker' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.344s] DEBUG:colcon.colcon_core.verb:Building package 'tb4_tracker' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker', 'merge_install': False, 'path': '/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker', 'symlink_install': False, 'test_result_base': None}
+[0.344s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.345s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.345s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rohmxx/Documents/dwa_nonholonomic/tb4_asldwa' with build type 'ament_cmake'
+[0.345s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rohmxx/Documents/dwa_nonholonomic/tb4_asldwa'
+[0.347s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.347s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.347s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.354s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner' with build type 'ament_cmake'
+[0.354s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner'
+[0.354s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.355s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.361s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rohmxx/Documents/dwa_nonholonomic/tb4_motion' with build type 'ament_cmake'
+[0.361s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rohmxx/Documents/dwa_nonholonomic/tb4_motion'
+[0.362s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.362s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.368s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rohmxx/Documents/dwa_nonholonomic/tb4_obstacle' with build type 'ament_cmake'
+[0.368s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rohmxx/Documents/dwa_nonholonomic/tb4_obstacle'
+[0.368s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.369s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.375s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker' with build type 'ament_cmake'
+[0.375s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker'
+[0.376s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.376s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.388s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_asldwa': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_asldwa -- -j12 -l12
+[0.391s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner -- -j12 -l12
+[0.394s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion -- -j12 -l12
+[0.397s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle -- -j12 -l12
+[0.401s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake /home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker -DCMAKE_INSTALL_PREFIX=/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker
+[0.460s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_asldwa' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_asldwa -- -j12 -l12
+[0.471s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_asldwa': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_asldwa
+[0.473s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner -- -j12 -l12
+[0.474s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner
+[0.475s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle -- -j12 -l12
+[0.477s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle
+[0.484s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tb4_asldwa)
+[0.484s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion -- -j12 -l12
+[0.486s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion
+[0.489s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_asldwa' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_asldwa
+[0.493s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa' for CMake module files
+[0.494s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa' for CMake config files
+[0.494s] Level 1:colcon.colcon_core.shell:create_environment_hook('tb4_asldwa', 'cmake_prefix_path')
+[0.495s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/hook/cmake_prefix_path.ps1'
+[0.495s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/hook/cmake_prefix_path.dsv'
+[0.496s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/hook/cmake_prefix_path.sh'
+[0.496s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/lib'
+[0.497s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/bin'
+[0.497s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/lib/pkgconfig/tb4_asldwa.pc'
+[0.497s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/lib/python3.10/site-packages'
+[0.497s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/bin'
+[0.497s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/package.ps1'
+[0.498s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/package.dsv'
+[0.498s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/package.sh'
+[0.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/package.bash'
+[0.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/package.zsh'
+[0.500s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/colcon-core/packages/tb4_asldwa)
+[0.502s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tb4_asldwa)
+[0.502s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa' for CMake module files
+[0.503s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa' for CMake config files
+[0.503s] Level 1:colcon.colcon_core.shell:create_environment_hook('tb4_asldwa', 'cmake_prefix_path')
+[0.504s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/hook/cmake_prefix_path.ps1'
+[0.504s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/hook/cmake_prefix_path.dsv'
+[0.504s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/hook/cmake_prefix_path.sh'
+[0.505s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/lib'
+[0.505s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/bin'
+[0.505s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/lib/pkgconfig/tb4_asldwa.pc'
+[0.505s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/lib/python3.10/site-packages'
+[0.505s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/bin'
+[0.506s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/package.ps1'
+[0.506s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/package.dsv'
+[0.507s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/package.sh'
+[0.507s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/package.bash'
+[0.508s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/tb4_asldwa/package.zsh'
+[0.508s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_asldwa/share/colcon-core/packages/tb4_asldwa)
+[0.509s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tb4_dwa_planner)
+[0.510s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner' for CMake module files
+[0.510s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner
+[0.510s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner' for CMake config files
+[0.511s] Level 1:colcon.colcon_core.shell:create_environment_hook('tb4_dwa_planner', 'cmake_prefix_path')
+[0.511s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/hook/cmake_prefix_path.ps1'
+[0.511s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/hook/cmake_prefix_path.dsv'
+[0.512s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/hook/cmake_prefix_path.sh'
+[0.512s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/lib'
+[0.512s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/bin'
+[0.512s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/lib/pkgconfig/tb4_dwa_planner.pc'
+[0.512s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/lib/python3.10/site-packages'
+[0.513s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/bin'
+[0.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/package.ps1'
+[0.513s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/package.dsv'
+[0.514s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/package.sh'
+[0.514s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/package.bash'
+[0.514s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/package.zsh'
+[0.515s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/colcon-core/packages/tb4_dwa_planner)
+[0.515s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tb4_dwa_planner)
+[0.515s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner' for CMake module files
+[0.516s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner' for CMake config files
+[0.516s] Level 1:colcon.colcon_core.shell:create_environment_hook('tb4_dwa_planner', 'cmake_prefix_path')
+[0.516s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/hook/cmake_prefix_path.ps1'
+[0.516s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/hook/cmake_prefix_path.dsv'
+[0.517s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/hook/cmake_prefix_path.sh'
+[0.517s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/lib'
+[0.517s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/bin'
+[0.517s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/lib/pkgconfig/tb4_dwa_planner.pc'
+[0.518s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/lib/python3.10/site-packages'
+[0.518s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/bin'
+[0.518s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/package.ps1'
+[0.518s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/package.dsv'
+[0.519s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/package.sh'
+[0.519s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/package.bash'
+[0.520s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/tb4_dwa_planner/package.zsh'
+[0.520s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_dwa_planner/share/colcon-core/packages/tb4_dwa_planner)
+[0.520s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tb4_obstacle)
+[0.521s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle' for CMake module files
+[0.522s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle
+[0.522s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle' for CMake config files
+[0.522s] Level 1:colcon.colcon_core.shell:create_environment_hook('tb4_obstacle', 'cmake_prefix_path')
+[0.523s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/hook/cmake_prefix_path.ps1'
+[0.523s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/hook/cmake_prefix_path.dsv'
+[0.523s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/hook/cmake_prefix_path.sh'
+[0.524s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/lib'
+[0.524s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/bin'
+[0.524s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/lib/pkgconfig/tb4_obstacle.pc'
+[0.524s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/lib/python3.10/site-packages'
+[0.525s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/bin'
+[0.525s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.ps1'
+[0.525s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.dsv'
+[0.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.sh'
+[0.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.bash'
+[0.527s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.zsh'
+[0.527s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/colcon-core/packages/tb4_obstacle)
+[0.527s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tb4_obstacle)
+[0.528s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle' for CMake module files
+[0.528s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle' for CMake config files
+[0.528s] Level 1:colcon.colcon_core.shell:create_environment_hook('tb4_obstacle', 'cmake_prefix_path')
+[0.529s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/hook/cmake_prefix_path.ps1'
+[0.529s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/hook/cmake_prefix_path.dsv'
+[0.529s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/hook/cmake_prefix_path.sh'
+[0.530s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/lib'
+[0.530s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/bin'
+[0.530s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/lib/pkgconfig/tb4_obstacle.pc'
+[0.530s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/lib/python3.10/site-packages'
+[0.530s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/bin'
+[0.531s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.ps1'
+[0.531s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.dsv'
+[0.532s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.sh'
+[0.532s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.bash'
+[0.532s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.zsh'
+[0.533s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/colcon-core/packages/tb4_obstacle)
+[0.533s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tb4_motion)
+[0.533s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion' for CMake module files
+[0.534s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion
+[0.535s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion' for CMake config files
+[0.535s] Level 1:colcon.colcon_core.shell:create_environment_hook('tb4_motion', 'cmake_prefix_path')
+[0.535s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/hook/cmake_prefix_path.ps1'
+[0.536s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/hook/cmake_prefix_path.dsv'
+[0.536s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/hook/cmake_prefix_path.sh'
+[0.537s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/lib'
+[0.537s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/bin'
+[0.537s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/lib/pkgconfig/tb4_motion.pc'
+[0.537s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/lib/python3.10/site-packages'
+[0.537s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/bin'
+[0.538s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.ps1'
+[0.538s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.dsv'
+[0.538s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.sh'
+[0.539s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.bash'
+[0.539s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.zsh'
+[0.540s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/colcon-core/packages/tb4_motion)
+[0.540s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tb4_motion)
+[0.540s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion' for CMake module files
+[0.541s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion' for CMake config files
+[0.541s] Level 1:colcon.colcon_core.shell:create_environment_hook('tb4_motion', 'cmake_prefix_path')
+[0.541s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/hook/cmake_prefix_path.ps1'
+[0.542s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/hook/cmake_prefix_path.dsv'
+[0.542s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/hook/cmake_prefix_path.sh'
+[0.543s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/lib'
+[0.543s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/bin'
+[0.543s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/lib/pkgconfig/tb4_motion.pc'
+[0.543s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/lib/python3.10/site-packages'
+[0.543s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/bin'
+[0.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.ps1'
+[0.544s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.dsv'
+[0.545s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.sh'
+[0.545s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.bash'
+[0.546s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.zsh'
+[0.546s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/colcon-core/packages/tb4_motion)
+[0.889s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake /home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker -DCMAKE_INSTALL_PREFIX=/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker
+[0.902s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tb4_tracker)
+[0.903s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker' for CMake module files
+[0.903s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker' for CMake config files
+[0.903s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/bin'
+[0.903s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/lib/pkgconfig/tb4_tracker.pc'
+[0.903s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/lib/python3.10/site-packages'
+[0.904s] Level 1:colcon.colcon_core.environment:checking '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/bin'
+[0.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/package.ps1'
+[0.904s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/package.dsv'
+[0.904s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/package.sh'
+[0.905s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/package.bash'
+[0.905s] INFO:colcon.colcon_core.shell:Creating package script '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/package.zsh'
+[0.905s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/colcon-core/packages/tb4_tracker)
+[0.916s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.916s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.916s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[0.916s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.922s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.922s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.922s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.932s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.932s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rohmxx/Documents/dwa_nonholonomic/install/local_setup.ps1'
+[0.933s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rohmxx/Documents/dwa_nonholonomic/install/_local_setup_util_ps1.py'
+[0.934s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rohmxx/Documents/dwa_nonholonomic/install/setup.ps1'
+[0.937s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rohmxx/Documents/dwa_nonholonomic/install/local_setup.sh'
+[0.938s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rohmxx/Documents/dwa_nonholonomic/install/_local_setup_util_sh.py'
+[0.938s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rohmxx/Documents/dwa_nonholonomic/install/setup.sh'
+[0.940s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rohmxx/Documents/dwa_nonholonomic/install/local_setup.bash'
+[0.941s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rohmxx/Documents/dwa_nonholonomic/install/setup.bash'
+[0.944s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rohmxx/Documents/dwa_nonholonomic/install/local_setup.zsh'
+[0.944s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rohmxx/Documents/dwa_nonholonomic/install/setup.zsh'

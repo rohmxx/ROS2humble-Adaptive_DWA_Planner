@@ -1,0 +1,4 @@
+source;share/tb4_asldwa/local_setup.bash
+source;share/tb4_asldwa/local_setup.dsv
+source;share/tb4_asldwa/local_setup.sh
+source;share/tb4_asldwa/local_setup.zsh

@@ -1,0 +1,7 @@
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:[m[K In member function ‘[01m[Kvoid RobotMovementTracker::goal_status_callback(action_msgs::msg::GoalStatusArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:44:78:[m[K [01;31m[Kerror: [m[K‘[01m[KSTATUS_ACTIVE[m[K’ is not a member of ‘[01m[Kaction_msgs::msg::GoalStatus[m[K’ {aka ‘[01m[Kaction_msgs::msg::GoalStatus_<std::allocator<void> >[m[K’}
+   44 |             if (!tracking_ && status.status == action_msgs::msg::GoalStatus::[01;31m[KSTATUS_ACTIVE[m[K)
+      |                                                                              [01;31m[K^~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/tb4_tracker.dir/build.make:76: CMakeFiles/tb4_tracker.dir/src/tb4_tracker.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/tb4_tracker.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

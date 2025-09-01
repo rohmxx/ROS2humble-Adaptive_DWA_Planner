@@ -1,0 +1,147 @@
+[0.000000] (-) TimerEvent: {}
+[0.000705] (tb4_motion) JobQueued: {'identifier': 'tb4_motion', 'dependencies': OrderedDict()}
+[0.000899] (tb4_motion) JobStarted: {'identifier': 'tb4_motion'}
+[0.013402] (tb4_motion) JobProgress: {'identifier': 'tb4_motion', 'progress': 'cmake'}
+[0.019709] (tb4_motion) JobProgress: {'identifier': 'tb4_motion', 'progress': 'build'}
+[0.020981] (tb4_motion) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion', '--', '-j12', '-l12'], 'cwd': '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rohmxx'), ('LC_TIME', 'id_ID.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/rohmxx/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/snap/code/191/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rohmxx'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.99.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/191/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/rohmxx/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/191/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'id_ID.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/191/usr/share/code/code'), ('MANAGERPID', '1702'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2007'), ('BUNDLED_DEBUGPY_PATH', '/home/rohmxx/.vscode/extensions/ms-python.debugpy-2025.6.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '14645'), ('COLCON_PREFIX_PATH', '/home/rohmxx/Documents/dwa_nonholonomic/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'rohmxx'), ('JOURNAL_STREAM', '8:10846'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'rohmxx'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/rohmxx/.local/bin:/opt/ros/humble/bin:/home/rohmxx/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/rohmxx/.vscode/extensions/ms-python.debugpy-2025.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/rohmxx/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/rohmxx-SFX14-41G:@/tmp/.ICE-unix/1980,unix/rohmxx-SFX14-41G:/tmp/.ICE-unix/1980'), ('GTK_EXE_PREFIX', '/snap/code/191/usr'), ('INVOCATION_ID', '8aa4cc33146e42d6bf51fd3c1fb427d8'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('BAMF_DESKTOP_FILE_HINT', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('LOCPATH', '/snap/code/191/usr/lib/locale'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/rohmxx/.vscode/extensions/ms-python.debugpy-2025.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-d89e4f36c8d9cb1c.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/rohmxx/snap/code/191/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-35756f083a.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/rohmxx/snap/code/191/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/home/rohmxx/snap/code/191/.local/share:/home/rohmxx/snap/code/191:/snap/code/191/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion:/opt/ros/humble')]), 'shell': False}
+[0.095325] (tb4_motion) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target tb4_motion\x1b[0m\n'}
+[0.099648] (-) TimerEvent: {}
+[0.129532] (tb4_motion) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/tb4_motion.dir/src/tb4_motion.cpp.o\x1b[0m\n'}
+[0.199777] (-) TimerEvent: {}
+[0.300158] (-) TimerEvent: {}
+[0.400855] (-) TimerEvent: {}
+[0.501316] (-) TimerEvent: {}
+[0.601676] (-) TimerEvent: {}
+[0.702298] (-) TimerEvent: {}
+[0.803032] (-) TimerEvent: {}
+[0.903573] (-) TimerEvent: {}
+[1.004105] (-) TimerEvent: {}
+[1.104513] (-) TimerEvent: {}
+[1.204978] (-) TimerEvent: {}
+[1.305380] (-) TimerEvent: {}
+[1.405865] (-) TimerEvent: {}
+[1.506349] (-) TimerEvent: {}
+[1.606899] (-) TimerEvent: {}
+[1.707625] (-) TimerEvent: {}
+[1.808174] (-) TimerEvent: {}
+[1.908715] (-) TimerEvent: {}
+[2.009590] (-) TimerEvent: {}
+[2.110155] (-) TimerEvent: {}
+[2.210644] (-) TimerEvent: {}
+[2.311170] (-) TimerEvent: {}
+[2.411615] (-) TimerEvent: {}
+[2.512081] (-) TimerEvent: {}
+[2.612767] (-) TimerEvent: {}
+[2.713382] (-) TimerEvent: {}
+[2.813829] (-) TimerEvent: {}
+[2.914233] (-) TimerEvent: {}
+[3.014661] (-) TimerEvent: {}
+[3.115057] (-) TimerEvent: {}
+[3.215478] (-) TimerEvent: {}
+[3.315970] (-) TimerEvent: {}
+[3.416346] (-) TimerEvent: {}
+[3.516686] (-) TimerEvent: {}
+[3.617044] (-) TimerEvent: {}
+[3.717458] (-) TimerEvent: {}
+[3.817950] (-) TimerEvent: {}
+[3.918442] (-) TimerEvent: {}
+[4.018929] (-) TimerEvent: {}
+[4.119332] (-) TimerEvent: {}
+[4.219829] (-) TimerEvent: {}
+[4.320284] (-) TimerEvent: {}
+[4.420762] (-) TimerEvent: {}
+[4.521180] (-) TimerEvent: {}
+[4.621645] (-) TimerEvent: {}
+[4.722313] (-) TimerEvent: {}
+[4.822720] (-) TimerEvent: {}
+[4.923293] (-) TimerEvent: {}
+[5.023647] (-) TimerEvent: {}
+[5.124221] (-) TimerEvent: {}
+[5.224692] (-) TimerEvent: {}
+[5.325165] (-) TimerEvent: {}
+[5.425581] (-) TimerEvent: {}
+[5.526046] (-) TimerEvent: {}
+[5.626451] (-) TimerEvent: {}
+[5.727585] (-) TimerEvent: {}
+[5.827988] (-) TimerEvent: {}
+[5.928491] (-) TimerEvent: {}
+[6.028974] (-) TimerEvent: {}
+[6.129399] (-) TimerEvent: {}
+[6.229814] (-) TimerEvent: {}
+[6.330245] (-) TimerEvent: {}
+[6.430649] (-) TimerEvent: {}
+[6.531038] (-) TimerEvent: {}
+[6.631406] (-) TimerEvent: {}
+[6.731866] (-) TimerEvent: {}
+[6.832177] (-) TimerEvent: {}
+[6.932503] (-) TimerEvent: {}
+[7.032995] (-) TimerEvent: {}
+[7.133416] (-) TimerEvent: {}
+[7.233778] (-) TimerEvent: {}
+[7.334250] (-) TimerEvent: {}
+[7.434595] (-) TimerEvent: {}
+[7.535007] (-) TimerEvent: {}
+[7.635505] (-) TimerEvent: {}
+[7.736049] (-) TimerEvent: {}
+[7.836443] (-) TimerEvent: {}
+[7.936827] (-) TimerEvent: {}
+[8.037222] (-) TimerEvent: {}
+[8.137893] (-) TimerEvent: {}
+[8.238385] (-) TimerEvent: {}
+[8.338773] (-) TimerEvent: {}
+[8.439104] (-) TimerEvent: {}
+[8.539417] (-) TimerEvent: {}
+[8.640246] (-) TimerEvent: {}
+[8.740640] (-) TimerEvent: {}
+[8.841048] (-) TimerEvent: {}
+[8.941454] (-) TimerEvent: {}
+[9.041912] (-) TimerEvent: {}
+[9.142398] (-) TimerEvent: {}
+[9.242844] (-) TimerEvent: {}
+[9.343284] (-) TimerEvent: {}
+[9.443788] (-) TimerEvent: {}
+[9.544278] (-) TimerEvent: {}
+[9.644657] (-) TimerEvent: {}
+[9.745097] (-) TimerEvent: {}
+[9.845601] (-) TimerEvent: {}
+[9.946026] (-) TimerEvent: {}
+[10.046414] (-) TimerEvent: {}
+[10.146813] (-) TimerEvent: {}
+[10.247239] (-) TimerEvent: {}
+[10.347745] (-) TimerEvent: {}
+[10.448210] (-) TimerEvent: {}
+[10.548632] (-) TimerEvent: {}
+[10.649071] (-) TimerEvent: {}
+[10.678577] (tb4_motion) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable tb4_motion\x1b[0m\n'}
+[10.749189] (-) TimerEvent: {}
+[10.849598] (-) TimerEvent: {}
+[10.950233] (-) TimerEvent: {}
+[11.050754] (-) TimerEvent: {}
+[11.151302] (-) TimerEvent: {}
+[11.251892] (-) TimerEvent: {}
+[11.303068] (tb4_motion) StdoutLine: {'line': b'[100%] Built target tb4_motion\n'}
+[11.322712] (tb4_motion) CommandEnded: {'returncode': 0}
+[11.323581] (tb4_motion) JobProgress: {'identifier': 'tb4_motion', 'progress': 'install'}
+[11.339753] (tb4_motion) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion'], 'cwd': '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'rohmxx'), ('LC_TIME', 'id_ID.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/rohmxx/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/snap/code/191/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rohmxx'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.99.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/191/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/rohmxx/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/191/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'id_ID.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/191/usr/share/code/code'), ('MANAGERPID', '1702'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2007'), ('BUNDLED_DEBUGPY_PATH', '/home/rohmxx/.vscode/extensions/ms-python.debugpy-2025.6.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '14645'), ('COLCON_PREFIX_PATH', '/home/rohmxx/Documents/dwa_nonholonomic/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'rohmxx'), ('JOURNAL_STREAM', '8:10846'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'rohmxx'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/rohmxx/.local/bin:/opt/ros/humble/bin:/home/rohmxx/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/rohmxx/.vscode/extensions/ms-python.debugpy-2025.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/rohmxx/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/rohmxx-SFX14-41G:@/tmp/.ICE-unix/1980,unix/rohmxx-SFX14-41G:/tmp/.ICE-unix/1980'), ('GTK_EXE_PREFIX', '/snap/code/191/usr'), ('INVOCATION_ID', '8aa4cc33146e42d6bf51fd3c1fb427d8'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('BAMF_DESKTOP_FILE_HINT', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('LOCPATH', '/snap/code/191/usr/lib/locale'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/rohmxx/.vscode/extensions/ms-python.debugpy-2025.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-d89e4f36c8d9cb1c.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/rohmxx/snap/code/191/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-35756f083a.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/rohmxx/snap/code/191/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/home/rohmxx/snap/code/191/.local/share:/home/rohmxx/snap/code/191:/snap/code/191/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion:/opt/ros/humble')]), 'shell': False}
+[11.351158] (tb4_motion) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[11.351451] (tb4_motion) StdoutLine: {'line': b'-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/lib/tb4_motion/tb4_motion\n'}
+[11.351954] (-) TimerEvent: {}
+[11.359729] (tb4_motion) StdoutLine: {'line': b'-- Set runtime path of "/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/lib/tb4_motion/tb4_motion" to ""\n'}
+[11.360514] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/ament_index/resource_index/package_run_dependencies/tb4_motion\n'}
+[11.360641] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/ament_index/resource_index/parent_prefix_path/tb4_motion\n'}
+[11.360776] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/environment/ament_prefix_path.sh\n'}
+[11.360885] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/environment/ament_prefix_path.dsv\n'}
+[11.360993] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/environment/path.sh\n'}
+[11.361087] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/environment/path.dsv\n'}
+[11.361183] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/local_setup.bash\n'}
+[11.361284] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/local_setup.sh\n'}
+[11.361386] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/local_setup.zsh\n'}
+[11.362762] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/local_setup.dsv\n'}
+[11.362920] (tb4_motion) StdoutLine: {'line': b'-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.dsv\n'}
+[11.363030] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/ament_index/resource_index/packages/tb4_motion\n'}
+[11.363135] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/cmake/tb4_motionConfig.cmake\n'}
+[11.363237] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/cmake/tb4_motionConfig-version.cmake\n'}
+[11.363340] (tb4_motion) StdoutLine: {'line': b'-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.xml\n'}
+[11.364531] (tb4_motion) CommandEnded: {'returncode': 0}
+[11.386940] (tb4_motion) JobEnded: {'identifier': 'tb4_motion', 'rc': 0}
+[11.387636] (-) EventReactorShutdown: {}

@@ -1,0 +1,56 @@
+[0.011s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rohmxx/Documents/dwa_nonholonomic/tb4_obstacle -DCMAKE_INSTALL_PREFIX=/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle
+[0.060s] -- The C compiler identification is GNU 11.4.0
+[0.108s] -- The CXX compiler identification is GNU 11.4.0
+[0.115s] -- Detecting C compiler ABI info
+[0.178s] -- Detecting C compiler ABI info - done
+[0.184s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.184s] -- Detecting C compile features
+[0.185s] -- Detecting C compile features - done
+[0.187s] -- Detecting CXX compiler ABI info
+[0.259s] -- Detecting CXX compiler ABI info - done
+[0.264s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.265s] -- Detecting CXX compile features
+[0.265s] -- Detecting CXX compile features - done
+[0.268s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.393s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.478s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.524s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.529s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.538s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.550s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.566s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.609s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.612s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.699s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.728s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.777s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.787s] -- Looking for pthread.h
+[0.858s] -- Looking for pthread.h - found
+[0.859s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.928s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.929s] -- Found Threads: TRUE  
+[0.977s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.005s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.079s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.079s] -- Configured cppcheck include dirs: 
+[1.079s] -- Configured cppcheck exclude dirs and/or files: 
+[1.080s] -- Added test 'lint_cmake' to check CMake code style
+[1.081s] -- Added test 'uncrustify' to check C / C++ code style
+[1.081s] -- Configured uncrustify additional arguments: 
+[1.081s] -- Added test 'xmllint' to check XML markup files
+[1.083s] -- Configuring done
+[1.085s] [31mCMake Error at CMakeLists.txt:25 (add_executable):
+[1.086s]   Cannot find source file:
+[1.086s] 
+[1.086s]     src/tb4_obstacle.cpp
+[1.086s] 
+[1.086s]   Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h
+[1.086s]   .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc
+[1.086s] 
+[1.086s] [0m
+[1.086s] [31mCMake Error at CMakeLists.txt:25 (add_executable):
+[1.086s]   No SOURCES given to target: tb4_obstacle
+[1.086s] 
+[1.086s] [0m
+[1.087s] [0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+[1.096s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/rohmxx/Documents/dwa_nonholonomic/tb4_obstacle -DCMAKE_INSTALL_PREFIX=/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle

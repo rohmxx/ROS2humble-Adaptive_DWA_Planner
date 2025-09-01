@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/tb4_obstacle.dir/src/tb4_obstacle.cpp.o[0m
+[100%] [32m[1mLinking CXX executable tb4_obstacle[0m
+[100%] Built target tb4_obstacle
+-- Install configuration: ""
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/lib/tb4_obstacle/tb4_obstacle
+-- Set runtime path of "/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/lib/tb4_obstacle/tb4_obstacle" to ""
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/ament_index/resource_index/package_run_dependencies/tb4_obstacle
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/ament_index/resource_index/parent_prefix_path/tb4_obstacle
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/environment/ament_prefix_path.sh
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/environment/path.sh
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/environment/path.dsv
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/local_setup.bash
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/local_setup.sh
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/local_setup.zsh
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/local_setup.dsv
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.dsv
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/ament_index/resource_index/packages/tb4_obstacle
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/cmake/tb4_obstacleConfig.cmake
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/cmake/tb4_obstacleConfig-version.cmake
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.xml

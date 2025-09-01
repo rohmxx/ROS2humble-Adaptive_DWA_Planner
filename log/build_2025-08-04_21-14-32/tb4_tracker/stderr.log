@@ -1,0 +1,30 @@
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:[m[K In constructor ‘[01m[KRobotMovementTracker::RobotMovementTracker()[m[K’:
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:39:12:[m[K [01;35m[Kwarning: [m[K‘[01m[KRobotMovementTracker::total_distance_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   39 |     double [01;35m[Ktotal_distance_[m[K;
+      |            [01;35m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:38:10:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kbool RobotMovementTracker::has_active_goal_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   38 |     bool [01;35m[Khas_active_goal_[m[K;
+      |          [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:19:5:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   19 |     [01;35m[KRobotMovementTracker[m[K()
+      |     [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:[m[K In member function ‘[01m[Kvoid RobotMovementTracker::goal_status_callback(action_msgs::msg::GoalStatusArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:52:52:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kconst std::array<unsigned char, 16>[m[K’ to ‘[01m[Kconst std::vector<unsigned char, std::allocator<unsigned char> >&[m[K’
+   52 |                 current_goal_uuid_ = to_uuid_array([01;31m[Kuuidd[m[K);
+      |                                                    [01;31m[K^~~~~[m[K
+      |                                                    [01;31m[K|[m[K
+      |                                                    [01;31m[Kconst std::array<unsigned char, 16>[m[K
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:93:71:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Kstd::array<unsigned char, 16> RobotMovementTracker::to_uuid_array(const std::vector<unsigned char, std::allocator<unsigned char> >&)[m[K’
+   93 |     std::array<uint8_t, 16> to_uuid_array([01;36m[Kconst std::vector<uint8_t>& vec[m[K)
+      |                                           [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:63:31:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kconst std::array<unsigned char, 16>[m[K’ to ‘[01m[Kconst std::vector<unsigned char, std::allocator<unsigned char> >&[m[K’
+   63 |                 to_uuid_array([01;31m[Kuuidd[m[K) == current_goal_uuid_ &&
+      |                               [01;31m[K^~~~~[m[K
+      |                               [01;31m[K|[m[K
+      |                               [01;31m[Kconst std::array<unsigned char, 16>[m[K
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_tracker/src/tb4_tracker.cpp:93:71:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Kstd::array<unsigned char, 16> RobotMovementTracker::to_uuid_array(const std::vector<unsigned char, std::allocator<unsigned char> >&)[m[K’
+   93 |     std::array<uint8_t, 16> to_uuid_array([01;36m[Kconst std::vector<uint8_t>& vec[m[K)
+      |                                           [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+gmake[2]: *** [CMakeFiles/tb4_tracker.dir/build.make:76: CMakeFiles/tb4_tracker.dir/src/tb4_tracker.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/tb4_tracker.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

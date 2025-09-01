@@ -1,0 +1,25 @@
+[0.022s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp -- -j12 -l12
+[0.092s] [ 50%] [32mBuilding CXX object CMakeFiles/dwa_planner.dir/src/dwa_planner.cpp.o[0m
+[10.120s] [100%] [32m[1mLinking CXX executable dwa_planner[0m
+[10.641s] [100%] Built target dwa_planner
+[10.653s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp -- -j12 -l12
+[10.655s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp
+[10.663s] -- Install configuration: ""
+[10.664s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/lib/custom_dwa_planner_cpp/dwa_planner
+[10.673s] -- Set runtime path of "/home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/lib/custom_dwa_planner_cpp/dwa_planner" to ""
+[10.674s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/ament_index/resource_index/package_run_dependencies/custom_dwa_planner_cpp
+[10.674s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/ament_index/resource_index/parent_prefix_path/custom_dwa_planner_cpp
+[10.674s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/environment/ament_prefix_path.sh
+[10.674s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/environment/ament_prefix_path.dsv
+[10.674s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/environment/path.sh
+[10.674s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/environment/path.dsv
+[10.674s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/local_setup.bash
+[10.674s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/local_setup.sh
+[10.674s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/local_setup.zsh
+[10.674s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/local_setup.dsv
+[10.675s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/package.dsv
+[10.675s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/ament_index/resource_index/packages/custom_dwa_planner_cpp
+[10.675s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/cmake/custom_dwa_planner_cppConfig.cmake
+[10.675s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/cmake/custom_dwa_planner_cppConfig-version.cmake
+[10.675s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/custom_dwa_planner_cpp/share/custom_dwa_planner_cpp/package.xml
+[10.677s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp

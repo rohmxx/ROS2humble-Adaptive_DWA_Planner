@@ -1,0 +1,69 @@
+[0.053s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake /home/rohmxx/Documents/dwa_nonholonomic/tb4_obstacle -DCMAKE_INSTALL_PREFIX=/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle
+[0.190s] -- The C compiler identification is GNU 11.4.0
+[0.315s] -- The CXX compiler identification is GNU 11.4.0
+[0.332s] -- Detecting C compiler ABI info
+[0.484s] -- Detecting C compiler ABI info - done
+[0.496s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.496s] -- Detecting C compile features
+[0.497s] -- Detecting C compile features - done
+[0.505s] -- Detecting CXX compiler ABI info
+[0.680s] -- Detecting CXX compiler ABI info - done
+[0.694s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.694s] -- Detecting CXX compile features
+[0.698s] -- Detecting CXX compile features - done
+[0.725s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.050s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.305s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[1.466s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.485s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.515s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.558s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.600s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.750s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.761s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.030s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.111s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.216s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.247s] -- Looking for pthread.h
+[2.417s] -- Looking for pthread.h - found
+[2.418s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.581s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.584s] -- Found Threads: TRUE  
+[2.720s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.805s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.014s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.016s] -- Configured cppcheck include dirs: 
+[3.016s] -- Configured cppcheck exclude dirs and/or files: 
+[3.020s] -- Added test 'lint_cmake' to check CMake code style
+[3.021s] -- Added test 'uncrustify' to check C / C++ code style
+[3.021s] -- Configured uncrustify additional arguments: 
+[3.023s] -- Added test 'xmllint' to check XML markup files
+[3.028s] -- Configuring done
+[3.047s] -- Generating done
+[3.054s] -- Build files have been written to: /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle
+[3.079s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake /home/rohmxx/Documents/dwa_nonholonomic/tb4_obstacle -DCMAKE_INSTALL_PREFIX=/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle
+[3.084s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle -- -j12 -l12
+[3.214s] [ 50%] [32mBuilding CXX object CMakeFiles/tb4_obstacle.dir/src/tb4_obstacle.cpp.o[0m
+[17.551s] [100%] [32m[1mLinking CXX executable tb4_obstacle[0m
+[18.325s] [100%] Built target tb4_obstacle
+[18.352s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle -- -j12 -l12
+[18.379s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle
+[18.393s] -- Install configuration: ""
+[18.393s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/lib/tb4_obstacle/tb4_obstacle
+[18.400s] -- Set runtime path of "/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/lib/tb4_obstacle/tb4_obstacle" to ""
+[18.400s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/ament_index/resource_index/package_run_dependencies/tb4_obstacle
+[18.400s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/ament_index/resource_index/parent_prefix_path/tb4_obstacle
+[18.401s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/environment/ament_prefix_path.sh
+[18.401s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/environment/ament_prefix_path.dsv
+[18.401s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/environment/path.sh
+[18.401s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/environment/path.dsv
+[18.402s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/local_setup.bash
+[18.402s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/local_setup.sh
+[18.402s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/local_setup.zsh
+[18.403s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/local_setup.dsv
+[18.403s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.dsv
+[18.403s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/ament_index/resource_index/packages/tb4_obstacle
+[18.404s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/cmake/tb4_obstacleConfig.cmake
+[18.404s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/cmake/tb4_obstacleConfig-version.cmake
+[18.404s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_obstacle/share/tb4_obstacle/package.xml
+[18.410s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_obstacle

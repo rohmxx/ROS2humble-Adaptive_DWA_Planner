@@ -1,0 +1,5 @@
+[0.000000] (-) TimerEvent: {}
+[0.000751] (-) JobUnselected: {'identifier': 'custom_dwa_planner_cpp'}
+[0.001073] (-) JobUnselected: {'identifier': 'tb4_motion'}
+[0.001240] (-) JobUnselected: {'identifier': 'tb4_obstacle'}
+[0.001499] (-) EventReactorShutdown: {}

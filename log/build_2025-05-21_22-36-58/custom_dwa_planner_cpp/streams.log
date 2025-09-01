@@ -1,0 +1,5 @@
+[0.019s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp -- -j12 -l12
+[0.037s] [0mCMake Error: The source directory "/home/rohmxx/Documents/dwa_nonholonomic/dwa_planner" does not exist.
+[0.037s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.038s] gmake: *** [Makefile:267: cmake_check_build_system] Error 1
+[0.041s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/custom_dwa_planner_cpp -- -j12 -l12

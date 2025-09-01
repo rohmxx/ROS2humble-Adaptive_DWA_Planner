@@ -1,0 +1,7 @@
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:[m[K In constructor ‘[01m[KDWALocalPlanner::DWALocalPlanner()[m[K’:
+[01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:36:13:[m[K [01;31m[Kerror: [m[Kunable to find numeric literal operator ‘[01m[Koperator""ms[m[K’
+   36 |             [01;31m[K100ms[m[K, std::bind(&DWALocalPlanner::computeDWA, this));
+      |             [01;31m[K^~~~~[m[K
+gmake[2]: *** [CMakeFiles/dwa_planner.dir/build.make:76: CMakeFiles/dwa_planner.dir/src/dwa_planner.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/dwa_planner.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

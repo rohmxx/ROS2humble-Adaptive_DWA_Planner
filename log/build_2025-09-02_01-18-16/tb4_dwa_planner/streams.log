@@ -1,0 +1,38 @@
+[0.042s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner -- -j12 -l12
+[0.111s] [ 50%] [32mBuilding CXX object CMakeFiles/dwa_planner.dir/src/dwa_planner.cpp.o[0m
+[2.580s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:666:6:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+[2.580s]   666 |     }
+[2.580s]       |      [01;31m[K^[m[K
+[2.580s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:25:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+[2.580s]    25 | [01;36m[K{[m[K
+[2.580s]       | [01;36m[K^[m[K
+[2.620s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:[m[K In constructor ‘[01m[KDWALocalPlanner::DWALocalPlanner()[m[K’:
+[2.620s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:215:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kmovement_loop[m[K’ is not a member of ‘[01m[KDWALocalPlanner[m[K’
+[2.621s]   215 |                                    bind(&DWALocalPlanner::[01;31m[Kmovement_loop[m[K, this));
+[2.621s]       |                                                           [01;31m[K^~~~~~~~~~~~~[m[K
+[2.646s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:[m[K In member function ‘[01m[Kstd::pair<double, double> DWALocalPlanner::get_best_path()[m[K’:
+[2.646s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:626:9:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+[2.646s]   626 |         [01;31m[K{[m[K
+[2.646s]       |         [01;31m[K^[m[K
+[2.646s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:[m[K In member function ‘[01m[Kint DWALocalPlanner::main(int, char**)[m[K’:
+[2.646s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:663:50:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KDWALocalPlanner::make_shared<DWALocalPlanner>()[m[K’
+[2.646s]   663 |         rclcpp::spin([01;31m[Kmake_shared<DWALocalPlanner>()[m[K);
+[2.646s]       |                      [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[2.656s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/context.hpp:35[m[K,
+[2.656s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:34[m[K,
+[2.656s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.656s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.656s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.656s]                  from [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:1[m[K:
+[2.657s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kstatic std::shared_ptr<rclcpp::Node> rclcpp::Node::make_shared(Args&& ...) [with Args = {DWALocalPlanner}][m[K’
+[2.657s]    80 |   [01;36m[KRCLCPP_SMART_PTR_DEFINITIONS[m[K(Node)
+[2.657s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.657s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:80:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[2.657s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:[m[K At global scope:
+[2.657s] [01m[K/home/rohmxx/Documents/dwa_nonholonomic/tb4_dwa_planner/src/dwa_planner.cpp:666:6:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id at end of input
+[2.657s]   666 |     }
+[2.657s]       |      [01;31m[K^[m[K
+[5.841s] gmake[2]: *** [CMakeFiles/dwa_planner.dir/build.make:76: CMakeFiles/dwa_planner.dir/src/dwa_planner.cpp.o] Error 1
+[5.842s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/dwa_planner.dir/all] Error 2
+[5.842s] gmake: *** [Makefile:146: all] Error 2
+[5.845s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_dwa_planner -- -j12 -l12

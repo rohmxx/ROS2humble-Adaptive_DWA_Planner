@@ -1,0 +1,23 @@
+[0.052s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion -- -j12 -l12
+[0.163s] [100%] Built target tb4_motion
+[0.196s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion -- -j12 -l12
+[0.199s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion
+[0.224s] -- Install configuration: ""
+[0.224s] -- Execute custom install script
+[0.224s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/lib/tb4_motion/tb4_motion
+[0.225s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/ament_index/resource_index/package_run_dependencies/tb4_motion
+[0.225s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/ament_index/resource_index/parent_prefix_path/tb4_motion
+[0.225s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/environment/ament_prefix_path.sh
+[0.225s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/environment/ament_prefix_path.dsv
+[0.226s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/environment/path.sh
+[0.226s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/environment/path.dsv
+[0.227s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/local_setup.bash
+[0.227s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/local_setup.sh
+[0.227s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/local_setup.zsh
+[0.228s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/local_setup.dsv
+[0.228s] -- Symlinking: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.dsv
+[0.251s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/ament_index/resource_index/packages/tb4_motion
+[0.252s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/cmake/tb4_motionConfig.cmake
+[0.253s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/cmake/tb4_motionConfig-version.cmake
+[0.253s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_motion/share/tb4_motion/package.xml
+[0.291s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_motion

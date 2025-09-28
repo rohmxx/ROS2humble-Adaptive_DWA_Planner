@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-2e85f076fcc533e73608.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "tb4_path_handling",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "path_capture::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-path_capture-2222115a63c25ea8a7d4.json",
+					"name" : "path_capture",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "path_publish::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-path_publish-6869824b6a05449ef1c8.json",
+					"name" : "path_publish",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tb4_path_handling_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tb4_path_handling_uninstall-b6f97bd67aff065405a3.json",
+					"name" : "tb4_path_handling_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-5f3bb95bf2c93bb2d111.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_path_handling",
+		"source" : "/home/rohmxx/Documents/dwa_nonholonomic/tb4_path_handling"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

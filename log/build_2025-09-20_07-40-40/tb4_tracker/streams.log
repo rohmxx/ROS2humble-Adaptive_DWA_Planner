@@ -1,0 +1,23 @@
+[0.029s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker -- -j12 -l12
+[0.099s] [100%] Built target tb4_tracker
+[0.116s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker -- -j12 -l12
+[0.118s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker
+[0.128s] -- Install configuration: ""
+[0.129s] -- Execute custom install script
+[0.129s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/lib/tb4_tracker/tb4_tracker
+[0.129s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/ament_index/resource_index/package_run_dependencies/tb4_tracker
+[0.129s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/ament_index/resource_index/parent_prefix_path/tb4_tracker
+[0.130s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/environment/ament_prefix_path.sh
+[0.130s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/environment/ament_prefix_path.dsv
+[0.130s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/environment/path.sh
+[0.130s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/environment/path.dsv
+[0.130s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/local_setup.bash
+[0.130s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/local_setup.sh
+[0.131s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/local_setup.zsh
+[0.131s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/local_setup.dsv
+[0.131s] -- Symlinking: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/package.dsv
+[0.144s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/ament_index/resource_index/packages/tb4_tracker
+[0.144s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/cmake/tb4_trackerConfig.cmake
+[0.144s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/cmake/tb4_trackerConfig-version.cmake
+[0.144s] -- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/package.xml
+[0.172s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_tracker

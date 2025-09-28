@@ -1,0 +1,20 @@
+[ 50%] Built target path_capture
+[100%] Built target path_publish
+-- Install configuration: ""
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/lib/tb4_path_handling/path_capture
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/lib/tb4_path_handling/path_publish
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/ament_index/resource_index/package_run_dependencies/tb4_path_handling
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/ament_index/resource_index/parent_prefix_path/tb4_path_handling
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/environment/ament_prefix_path.sh
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/environment/path.sh
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/environment/path.dsv
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/local_setup.bash
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/local_setup.sh
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/local_setup.zsh
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/local_setup.dsv
+-- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/package.dsv
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/ament_index/resource_index/packages/tb4_path_handling
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/cmake/tb4_path_handlingConfig.cmake
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/cmake/tb4_path_handlingConfig-version.cmake
+-- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/package.xml

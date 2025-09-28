@@ -1,0 +1,4 @@
+source;share/tb4_path_handling/local_setup.bash
+source;share/tb4_path_handling/local_setup.dsv
+source;share/tb4_path_handling/local_setup.sh
+source;share/tb4_path_handling/local_setup.zsh

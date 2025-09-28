@@ -1,5 +1,6 @@
 #include <rclcpp/rclcpp.hpp>
 #include <geometry_msgs/msg/twist.hpp>
+#include <nav_msgs/msg/path.hpp>
 #include <nav_msgs/msg/odometry.hpp>
 #include <sensor_msgs/msg/laser_scan.hpp>
 #include <visualization_msgs/msg/marker.hpp>
@@ -29,17 +30,6 @@ public:
     double speed_weight = 0.0;
     // double avoidcollision_weight = 10000.0;
 
-    rclcpp::Subscription<nav_msgs::msg::Odometry>::SharedPtr odom_sub_;
-    rclcpp::Subscription<sensor_msgs::msg::LaserScan>::SharedPtr scan_sub_;
-    rclcpp::Subscription<action_msgs::msg::GoalStatusArray>::SharedPtr goal_status_sub_;
-    rclcpp::Publisher<geometry_msgs::msg::Twist>::SharedPtr cmd_pub_;
-    rclcpp::TimerBase::SharedPtr timer_;
-    nav_msgs::msg::Odometry::SharedPtr odom_data_;
-    sensor_msgs::msg::LaserScan::SharedPtr scan_data_;
-    vector<pair<double, double>> obstacle_points_;
-    double robot_posx = 0.0, robot_posy = 0.0, robot_yaw = 0.0, goal_x_ = 0.0, goal_y_ = 0.0;
-    bool goal_reached_ = false;
-    double min_speed_ = 0.0, max_speed_ = 0.46, max_turn_ = 2.0, step_time_ = 0.05;
     struct Pose2D
     {
         double x;
@@ -47,11 +37,24 @@ public:
         double yaw;
     };
 
-    double time_start = 0;
-    double target_time_ = 0.0;     // Target time to reach goal in seconds
-    rclcpp::Time goal_start_time_; // When the current goal started
+    rclcpp::Subscription<nav_msgs::msg::Odometry>::SharedPtr odom_sub_;
+    rclcpp::Subscription<sensor_msgs::msg::LaserScan>::SharedPtr scan_sub_;
+    rclcpp::Subscription<action_msgs::msg::GoalStatusArray>::SharedPtr goal_status_sub_;
+    rclcpp::Subscription<nav_msgs::msg::Path>::SharedPtr path_sub_;
+    rclcpp::Publisher<geometry_msgs::msg::Twist>::SharedPtr cmd_pub_;
+    rclcpp::TimerBase::SharedPtr timer_;
+    nav_msgs::msg::Odometry::SharedPtr odom_data_;
+    sensor_msgs::msg::LaserScan::SharedPtr scan_data_;
+    vector<pair<double, double>> obstacle_points_;
+    std::vector<Pose2D> global_path_;
 
-    // --- Tracking members ---
+    double robot_posx = 0.0, robot_posy = 0.0, robot_yaw = 0.0, goal_x_ = 0.0, goal_y_ = 0.0;
+    bool goal_reached_ = false;
+    double min_speed_ = 0.0, max_speed_ = 0.46, max_turn_ = 1.0, step_time_ = 0.01;
+
+    double time_start = 0;
+    double target_time_ = 0.0;         // Target time to reach goal in seconds
+    rclcpp::Time goal_start_time_;     // When the current goal started
     bool tracking_ = false;            // true when a goal is active/executing
     double total_distance_ = 0.0;      // accumulated distance while tracking
     rclcpp::Time start_time_;          // start time for tracking
@@ -59,136 +62,6 @@ public:
     double last_position_x_ = 0.0;
     double last_position_y_ = 0.0;
     // ------------------------
-
-    // --- FUZZY LOGIC DEFINITIONS ---
-
-    // FIXED #1: Replaced triangular with gaussian to match the images.
-    // A Gaussian membership function defined by its center (c) and standard deviation (sigma).
-    double gaussian(double x, double c, double sigma)
-    {
-        return exp(-0.5 * pow((x - c) / sigma, 2));
-    }
-
-    // ---------------- FUZZY INPUTS ----------------
-    struct FuzzyOD
-    {
-        double O, PS, PM, PB, PH;
-    };
-
-    struct FuzzyGD
-    {
-        double O, PS, PM, PB, PH;
-    };
-
-    // Fuzzification for Obstacle Distance (0–10 m)
-    // FIXED #1: Updated to use gaussian functions with parameters estimated from the plot.
-    FuzzyOD fuzzifyOD(double od)
-    {
-        FuzzyOD m;
-        m.O = gaussian(od, 0.0, 0.9);
-        m.PS = gaussian(od, 2.5, 0.6);
-        m.PM = gaussian(od, 5.0, 0.7);
-        m.PB = gaussian(od, 7.5, 0.6);
-        m.PH = gaussian(od, 10.0, 0.9);
-        return m;
-    }
-
-    // Fuzzification for Goal Distance (0–20 m)
-    // FIXED #1: Updated to use gaussian functions with parameters estimated from the plot.
-    // Note: The plot for GD labels the second term "NS", but the rule tables use "PS".
-    // We will stick with "PS" to match the rules.
-    FuzzyGD fuzzifyGD(double gd)
-    {
-        FuzzyGD m;
-        m.O = gaussian(gd, 0.0, 1.5);
-        m.PS = gaussian(gd, 5.0, 1.2);  // Peak is at 5.0 in the diagram
-        m.PM = gaussian(gd, 10.0, 1.2); // Peak is at 10.0 in the diagram
-        m.PB = gaussian(gd, 15.0, 1.2); // Peak is at 15.0 in the diagram
-        m.PH = gaussian(gd, 20.0, 1.5);
-        return m;
-    }
-
-    // ---------------- FUZZY OUTPUTS ----------------
-    // FIXED #3: Added a comment to clarify the output method.
-    // These are singleton output values for defuzzification using the Weighted Average method.
-    // This is a practical simplification of the full fuzzy output sets shown in the diagrams.
-    map<string, double> outputValues = {
-        {"O", 0.0},   // Zero
-        {"PS", 0.25}, // Positive Small
-        {"PM", 0.5},  // Positive Medium
-        {"PB", 0.75}, // Positive Big
-        {"PH", 1.0}   // Positive High
-    };
-
-    // ---------------- RULE BASE ----------------
-    // Rule bases for Beta (distance weight) and Gamma (speed weight)
-    // The betaRuleBase was already correct.
-    map<pair<string, string>, string> betaRuleBase = {
-        // Rules with OD="O" (very close obstacle)
-        {{"O", "O"}, "PS"},  // Was "O", changed to "PS"
-        {{"O", "PS"}, "PS"}, // Was "O", changed to "PS"
-        {{"O", "PM"}, "PM"}, // Was "O", changed to "PM"
-        {{"O", "PB"}, "PM"}, // Was "O", changed to "PM"
-        {{"O", "PH"}, "PB"}, // Was "PS", changed to "PB"
-        // Rules with OD="PS" (somewhat close obstacle)
-        {{"PS", "O"}, "PS"},  // Was "O", changed to "PS"
-        {{"PS", "PS"}, "PS"}, // Was "O", changed to "PS"
-        {{"PS", "PM"}, "PM"}, // Was "O", changed to "PM"
-        {{"PS", "PB"}, "PB"}, // Was "PS", changed to "PB"
-        {{"PS", "PH"}, "PH"}, // Was "PM", changed to "PH"
-        // Rules with OD="PM" (medium distance obstacle)
-        {{"PM", "O"}, "O"},   // Keep as "O"
-        {{"PM", "PS"}, "PS"}, // Was "O", changed to "PS"
-        {{"PM", "PM"}, "PM"}, // Was "PS", changed to "PM"
-        {{"PM", "PB"}, "PB"}, // Was "PM", changed to "PB"
-        {{"PM", "PH"}, "PH"}, // Was "PB", changed to "PH"
-        // Rules with OD="PB" (far obstacle)
-        {{"PB", "O"}, "O"},   // Keep as "O"
-        {{"PB", "PS"}, "PS"}, // Keep as "PS"
-        {{"PB", "PM"}, "PM"}, // Keep as "PM"
-        {{"PB", "PB"}, "PB"}, // Keep as "PB"
-        {{"PB", "PH"}, "PH"}, // Keep as "PH"
-        // Rules with OD="PH" (very far obstacle)
-        {{"PH", "O"}, "PS"},  // Keep as "PS"
-        {{"PH", "PS"}, "PM"}, // Keep as "PM"
-        {{"PH", "PM"}, "PB"}, // Keep as "PB"
-        {{"PH", "PB"}, "PH"}, // Keep as "PH"
-        {{"PH", "PH"}, "PH"}  // Keep as "PH"
-    };
-
-    // FIXED #2: Corrected the entire gammaRuleBase to match Tabel 3.3
-    // The key is in the format {Od, Gd}
-    map<pair<string, string>, string> gammaRuleBase = {
-        // Column Od = O
-        {{"O", "O"}, "PS"},
-        {{"O", "PS"}, "PM"},
-        {{"O", "PM"}, "PB"},
-        {{"O", "PB"}, "PH"},
-        {{"O", "PH"}, "PH"},
-        // Column Od = PS
-        {{"PS", "O"}, "PS"},
-        {{"PS", "PS"}, "PS"},
-        {{"PS", "PM"}, "PM"},
-        {{"PS", "PB"}, "PB"},
-        {{"PS", "PH"}, "PH"},
-        // Column Od = PM
-        {{"PM", "O"}, "O"},
-        {{"PM", "PS"}, "PS"},
-        {{"PM", "PM"}, "PS"},
-        {{"PM", "PB"}, "PM"},
-        {{"PM", "PH"}, "PB"},
-        // Column Od = PB
-        {{"PB", "O"}, "O"},
-        {{"PB", "PS"}, "O"},
-        {{"PB", "PM"}, "PS"},
-        {{"PB", "PB"}, "PS"},
-        {{"PB", "PH"}, "PM"},
-        // Column Od = PH
-        {{"PH", "O"}, "O"},
-        {{"PH", "PS"}, "O"},
-        {{"PH", "PM"}, "O"},
-        {{"PH", "PB"}, "PS"},
-        {{"PH", "PH"}, "PS"}};
 
     DWALocalPlanner() : Node("dwa_planner")
     {
@@ -198,10 +71,12 @@ public:
             "/scan", 10, bind(&DWALocalPlanner::scan_callback, this, placeholders::_1));
         goal_status_sub_ = create_subscription<action_msgs::msg::GoalStatusArray>(
             "/navigate_to_pose/_action/status", 10, bind(&DWALocalPlanner::goal_status_callback, this, placeholders::_1));
+        path_sub_ = this->create_subscription<nav_msgs::msg::Path>(
+            "/captured_path", 10, std::bind(&DWALocalPlanner::path_callback, this, std::placeholders::_1));
 
         cmd_pub_ = create_publisher<geometry_msgs::msg::Twist>("/cmd_vel", 10);
 
-        step_time_ = 0.1;
+        step_time_ = 0.05;
 
         ask_for_goal();
 
@@ -219,16 +94,32 @@ public:
 private:
     void ask_for_goal()
     {
-        cout << "Enter goal X: ";
-        cin >> goal_x_;
-        cout << "Enter goal Y: ";
-        cin >> goal_y_;
-        cout << "Enter target time (seconds): ";
-        cin >> target_time_;
+        // cout << "Enter goal X: ";
+        // cin >> goal_x_;
+        // cout << "Enter goal Y: ";
+        // cin >> goal_y_;
+        // cout << "Enter target time (seconds): ";
+        // cin >> target_time_;
+        // goal_reached_ = false;
+        // goal_start_time_ = this->now();
+        // RCLCPP_INFO(get_logger(), "Goal set: (%.2f, %.2f) with target time %.2f seconds",
+        //             goal_x_, goal_y_, target_time_);
+
+        if (global_path_.empty())
+        {
+            return;
+        }
+
+        const Pose2D &goal_pose = global_path_.back();
+
+        goal_x_ = goal_pose.x;
+        goal_y_ = goal_pose.y;
         goal_reached_ = false;
         goal_start_time_ = this->now();
-        RCLCPP_INFO(get_logger(), "Goal set: (%.2f, %.2f) with target time %.2f seconds",
-                    goal_x_, goal_y_, target_time_);
+        tracking_ = true;
+
+        RCLCPP_INFO(get_logger(), "Goal set from global path: (%.2f, %.2f)",
+                    goal_x_, goal_y_);
     }
 
     // Calculate time remaining to reach goal
@@ -238,10 +129,43 @@ private:
             return 0.0;
 
         rclcpp::Time now = this->now();
-        double elapsed = (now - goal_start_time_).seconds();
+        double elapsed = 0;
+        // double elapsed = (now - goal_start_time_).seconds();
         double remaining = target_time_ - elapsed;
 
         return (remaining > 0.0) ? remaining : 0.0;
+    }
+
+    void path_callback(const nav_msgs::msg::Path::SharedPtr msg)
+    {
+        global_path_.clear();
+
+        for (const auto &pose_stamped : msg->poses)
+        {
+            Pose2D p;
+            p.x = pose_stamped.pose.position.x;
+            p.y = pose_stamped.pose.position.y;
+
+            // Convert quaternion to yaw
+            tf2::Quaternion q(
+                pose_stamped.pose.orientation.x,
+                pose_stamped.pose.orientation.y,
+                pose_stamped.pose.orientation.z,
+                pose_stamped.pose.orientation.w);
+            tf2::Matrix3x3 m(q);
+            double roll, pitch, yaw;
+            m.getRPY(roll, pitch, yaw);
+            p.yaw = yaw;
+
+            global_path_.push_back(p);
+        }
+
+        RCLCPP_INFO(this->get_logger(), "Received path with %zu points", global_path_.size());
+        // for (size_t i = 0; i < global_path_.size(); ++i)
+        // {
+        //     RCLCPP_INFO(this->get_logger(), "Point %zu: (x=%.2f, y=%.2f, yaw=%.2f rad)",
+        //                 i, global_path_[i].x, global_path_[i].y, global_path_[i].yaw);
+        // }
     }
 
     void odom_callback(const nav_msgs::msg::Odometry::SharedPtr msg)
@@ -368,56 +292,217 @@ private:
         }
     }
 
-    pair<double, double> fuzzyInference(double od, double gd)
+    // ---------------- Triangular Membership ----------------
+    double triangular(double x, double a, double b, double c)
     {
-        FuzzyOD odM = fuzzifyOD(od);
-        FuzzyGD gdM = fuzzifyGD(gd);
+        if (x <= a || x >= c)
+            return 0.0;
+        else if (x == b)
+            return 1.0;
+        else if (x < b)
+            return (x - a) / (b - a);
+        else
+            return (c - x) / (c - b);
+    }
 
-        // Collect all memberships
-        map<string, double> odSet = {{"O", odM.O}, {"PS", odM.PS}, {"PM", odM.PM}, {"PB", odM.PB}, {"PH", odM.PH}};
-        map<string, double> gdSet = {{"O", gdM.O}, {"PS", gdM.PS}, {"PM", gdM.PM}, {"PB", gdM.PB}, {"PH", gdM.PH}};
+    // ---------------- Fuzzification ----------------
+    void fuzzifyGD(double gd, double *O, double *PS, double *PM, double *PB, double *PH)
+    {
+        *O = triangular(gd, 0.0, 0.0, 2.0);
+        *PS = triangular(gd, 1.0, 3.0, 5.0);
+        *PM = triangular(gd, 2.0, 5.0, 8.0);
+        *PB = triangular(gd, 5.0, 7.0, 9.0);
+        *PH = triangular(gd, 8.0, 10.0, 10.0);
+    }
 
-        vector<pair<double, string>> beta_results;
-        vector<pair<double, string>> gamma_results;
+    void fuzzifyOD(double od, double *O, double *PS, double *PM, double *PB, double *PH)
+    {
+        *O = triangular(od, 0.0, 0.0, 1.0);
+        *PS = triangular(od, 0.0, 1.0, 2.0);
+        *PM = triangular(od, 1.0, 1.0, 3.0);
+        *PB = triangular(od, 2.0, 3.5, 5.0);
+        *PH = triangular(od, 4.0, 6.0, 6.0);
+    }
 
-        // Iterate over all combinations (25 rules each)
-        for (auto const &[od_key, od_val] : odSet)
+    // ---------------- Linguistic to crisp value ----------------
+    double fuzzyOutputValue(const char *label)
+    {
+        if (strcmp(label, "O") == 0)
+            return 0.0;
+        if (strcmp(label, "PS") == 0)
+            return 0.25;
+        if (strcmp(label, "PM") == 0)
+            return 0.5;
+        if (strcmp(label, "PB") == 0)
+            return 0.75;
+        if (strcmp(label, "PH") == 0)
+            return 1.0;
+        return 0.0; // default
+    }
+
+    // ---------------- Rule Base (Beta) ----------------
+    const char *betaRule(const char *gd, const char *od)
+    {
+        static const char *labels[] = {"O", "PS", "PM", "PB", "PH"};
+
+        // Rule table for β (from Table 1)
+        static const char *betaTable[5][5] = {
+            {"PS", "PS", "O", "O", "O"},    // Gd=O
+            {"PM", "PS", "PS", "O", "O"},   // Gd=PS
+            {"PB", "PM", "PS", "PS", "O"},  // Gd=PM
+            {"PH", "PB", "PM", "PS", "PS"}, // Gd=PB
+            {"PH", "PH", "PB", "PM", "PS"}  // Gd=PH
+        };
+
+        int i = -1, j = -1;
+        for (int k = 0; k < 5; k++)
         {
-            for (auto const &[gd_key, gd_val] : gdSet)
-            {
-                double mu = min(od_val, gd_val); // AND operator
-                if (mu > 0)
-                {
-                    // Apply Beta rule
-                    auto betaKey = make_pair(od_key, gd_key);
-                    if (betaRuleBase.count(betaKey))
-                        beta_results.push_back({mu, betaRuleBase.at(betaKey)});
+            if (strcmp(gd, labels[k]) == 0)
+                i = k;
+            if (strcmp(od, labels[k]) == 0)
+                j = k;
+        }
+        if (i == -1 || j == -1)
+            return "O"; // default safe
+        return betaTable[i][j];
+    }
 
-                    // Apply Gamma rule
-                    auto gammaKey = make_pair(od_key, gd_key);
-                    if (gammaRuleBase.count(gammaKey))
-                        gamma_results.push_back({mu, gammaRuleBase.at(gammaKey)});
-                }
+    // ---------------- Rule Base (Gamma) ----------------
+    const char *gammaRule(const char *gd, const char *od)
+    {
+        static const char *labels[] = {"O", "PS", "PM", "PB", "PH"};
+
+        // Rule table for γ (from Table 2)
+        static const char *gammaTable[5][5] = {
+            {"O", "O", "O", "O", "PS"},    // Gd=O
+            {"O", "O", "O", "PS", "PM"},   // Gd=PS
+            {"O", "O", "PS", "PM", "PB"},  // Gd=PM
+            {"O", "PS", "PM", "PB", "PH"}, // Gd=PB
+            {"PS", "PS", "PM", "PB", "PH"} // Gd=PH
+        };
+
+        int i = -1, j = -1;
+        for (int k = 0; k < 5; k++)
+        {
+            if (strcmp(gd, labels[k]) == 0)
+                i = k;
+            if (strcmp(od, labels[k]) == 0)
+                j = k;
+        }
+        if (i == -1 || j == -1)
+            return "O"; // default safe
+        return gammaTable[i][j];
+    }
+
+    // ---------------- Main fuzzy evaluation ----------------
+    void fuzzyEvaluate(double gd, double od, double *beta, double *gamma)
+    {
+        double gdO, gdPS, gdPM, gdPB, gdPH;
+        double odO, odPS, odPM, odPB, odPH;
+
+        fuzzifyGD(gd, &gdO, &gdPS, &gdPM, &gdPB, &gdPH);
+        fuzzifyOD(od, &odO, &odPS, &odPM, &odPB, &odPH);
+
+        // pick max membership label for GD
+        const char *gdLabel = "O";
+        double maxGD = gdO;
+        if (gdPS > maxGD)
+        {
+            gdLabel = "PS";
+            maxGD = gdPS;
+        }
+        if (gdPM > maxGD)
+        {
+            gdLabel = "PM";
+            maxGD = gdPM;
+        }
+        if (gdPB > maxGD)
+        {
+            gdLabel = "PB";
+            maxGD = gdPB;
+        }
+        if (gdPH > maxGD)
+        {
+            gdLabel = "PH";
+            maxGD = gdPH;
+        }
+
+        // pick max membership label for OD
+        const char *odLabel = "O";
+        double maxOD = odO;
+        if (odPS > maxOD)
+        {
+            odLabel = "PS";
+            maxOD = odPS;
+        }
+        if (odPM > maxOD)
+        {
+            odLabel = "PM";
+            maxOD = odPM;
+        }
+        if (odPB > maxOD)
+        {
+            odLabel = "PB";
+            maxOD = odPB;
+        }
+        if (odPH > maxOD)
+        {
+            odLabel = "PH";
+            maxOD = odPH;
+        }
+
+        // apply rules
+        const char *betaLabel = betaRule(gdLabel, odLabel);
+        const char *gammaLabel = gammaRule(gdLabel, odLabel);
+
+        *beta = fuzzyOutputValue(betaLabel);
+        *gamma = fuzzyOutputValue(gammaLabel);
+    }
+
+    double compute_near_obs_distance()
+    {
+        double min_dist = std::numeric_limits<double>::max();
+
+        for (const auto &[ox, oy] : obstacle_points_)
+        {
+            double dx = robot_posx - ox;
+            double dy = robot_posy - oy;
+            double dist = sqrt(dx * dx + dy * dy);
+            if (dist < min_dist)
+                min_dist = dist;
+        }
+
+        return min_dist;
+    }
+
+    double compute_remaining_path_length()
+    {
+        // Step 1: find nearest point index in path
+        size_t closest_idx = 0;
+        double min_dist = std::numeric_limits<double>::max();
+
+        for (size_t i = 0; i < global_path_.size(); i++)
+        {
+            double dx = robot_posx - global_path_[i].x;
+            double dy = robot_posy - global_path_[i].y;
+            double dist = std::hypot(dx, dy);
+            if (dist < min_dist)
+            {
+                min_dist = dist;
+                closest_idx = i;
             }
         }
 
-        // Defuzzification (weighted average)
-        double numB = 0, denB = 0, numG = 0, denG = 0;
-        for (auto const &b : beta_results)
+        // Step 2: accumulate distance from closest point to goal
+        double length = 0.0;
+        for (size_t i = closest_idx; i + 1 < global_path_.size(); i++)
         {
-            numB += b.first * outputValues.at(b.second);
-            denB += b.first;
-        }
-        for (auto const &g : gamma_results)
-        {
-            numG += g.first * outputValues.at(g.second);
-            denG += g.first;
+            double dx = global_path_[i + 1].x - global_path_[i].x;
+            double dy = global_path_[i + 1].y - global_path_[i].y;
+            length += std::hypot(dx, dy);
         }
 
-        double beta = (denB == 0 ? 0 : numB / denB);
-        double gamma = (denG == 0 ? 0 : numG / denG);
-
-        return {beta, gamma};
+        return length;
     }
 
     vector<Pose2D> simulate_trajectory(double v, double w, int steps = 50)
@@ -441,8 +526,8 @@ private:
     double adaptive_heading_weight(const vector<pair<double, double>> &obstacles)
     {
         const double lambda1 = 1.0;
-        const double rho1 = 10.0;
-        const double safe_distance = 1.0;
+        const double rho1 = 5.0;
+        const double safe_distance = 0.5;
 
         double min_dist = numeric_limits<double>::max();
         for (const auto &[ox, oy] : obstacles)
@@ -465,28 +550,56 @@ private:
         return adaptive_weight;
     }
 
-    double heading_to_goal(const vector<Pose2D> &trajectory)
+    int find_closest_path_point(const Pose2D &pose)
     {
-        const auto &final_pose = trajectory.back();
+        int closest_idx = 0;
+        double min_dist = std::numeric_limits<double>::max();
 
-        double dx = goal_x_ - final_pose.x;
-        double dy = goal_y_ - final_pose.y;
-        double heading_to_goal = atan2(dy, dx);
-        double heading_error = heading_to_goal - final_pose.yaw;
+        for (int i = 0; i < (int)global_path_.size(); i++)
+        {
+            double dx = pose.x - global_path_[i].x;
+            double dy = pose.y - global_path_[i].y;
+            double dist = std::hypot(dx, dy);
+            if (dist < min_dist)
+            {
+                min_dist = dist;
+                closest_idx = i;
+            }
+        }
+        return closest_idx;
+    }
 
-        heading_error = atan2(sin(heading_error), cos(heading_error));
-        double normalized_error = heading_error / M_PI;
+    double heading_to_path(const Pose2D &end_pose, int path_idx)
+    {
+        // Desired direction along the path
+        double dx = global_path_[path_idx + 1].x - global_path_[path_idx].x;
+        double dy = global_path_[path_idx + 1].y - global_path_[path_idx].y;
+        double path_heading = std::atan2(dy, dx);
+
+        // Heading error
+        double heading_error = path_heading - end_pose.yaw;
+        heading_error = std::atan2(std::sin(heading_error), std::cos(heading_error)); // normalize to [-pi,pi]
+
+        double normalized_error = std::fabs(heading_error) / M_PI;
+
+        // ---- Debug print ----
+        // RCLCPP_INFO(this->get_logger(),
+        //             "PathIdx=%d | Path(x=%.2f, y=%.2f, yaw=%.2f rad) "
+        //             "EndPoseYaw=%.2f rad | HeadingErr=%.2f rad | Norm=%.2f",
+        //             path_idx,
+        //             global_path_[path_idx].x, global_path_[path_idx].y, global_path_[path_idx].yaw,
+        //             end_pose.yaw,
+        //             heading_error,
+        //             normalized_error);
 
         return normalized_error;
     }
 
-    double distance_to_goal(const vector<Pose2D> &trajectory)
+    double distance_to_path(const Pose2D &end_pose, int path_idx)
     {
-        const auto &final_pose = trajectory.back();
-        double distance = hypot(goal_x_ - final_pose.x, goal_y_ - final_pose.y);
-        const double max_distance = 5.0;
-        double normalized_distance = 1.0 - min(distance / max_distance, 1.0);
-        return distance;
+        double dx = end_pose.x - global_path_[path_idx].x;
+        double dy = end_pose.y - global_path_[path_idx].y;
+        return std::hypot(dx, dy);
     }
 
     double distance_to_obs(const vector<Pose2D> &trajectory)
@@ -533,6 +646,8 @@ private:
         double time_remaining = get_time_remaining();
 
         static double alpha = 0;
+        static double beta = 0;
+        static double gamma = 0;
         static double heading_eval = 0;
         static double distance_eval = 0;
         static double speed_eval = 0;
@@ -540,24 +655,23 @@ private:
         static double time_factor = 0;
         static double score = 0;
 
-        double od = 10.0;
-        if (!obstacle_points_.empty())
-        {
-            for (const auto &[ox, oy] : obstacle_points_)
-            {
-                double dist = hypot(ox, oy);
-                if (dist < od)
-                {
-                    od = dist;
-                }
-            }
-        }
+        double gd = compute_remaining_path_length();
+        double od = compute_near_obs_distance();
 
-        double gd = hypot(goal_x_ - robot_posx, goal_y_ - robot_posy);
+        // constrain to safe ranges
+        if (gd < 0.0001)
+            gd = 0.0001;
+        else if (gd > 9.999)
+            gd = 9.999;
 
-        auto [beta, gamma] = fuzzyInference(od, gd);
+        if (od < 0.0001)
+            od = 0.0001;
+        else if (od > 5.999)
+            od = 5.999;
 
-        if (error < 1)
+        fuzzyEvaluate(gd, od, &beta, &gamma);
+
+        if (error < 0.5)
         {
             double goal_heading = atan2(goal_y_ - robot_posy, goal_x_ - robot_posx);
             double heading_error = goal_heading - robot_yaw;
@@ -584,19 +698,23 @@ private:
                 for (double speed = min_speed_; speed <= max_speed_; speed += 0.01)
                 {
                     auto trajectory = simulate_trajectory(speed, turn_rate);
+                    int path_idx = find_closest_path_point(trajectory.back());
 
                     alpha = adaptive_heading_weight(obstacle_points_);
-                    heading_eval = -heading_to_goal(trajectory) * alpha;
-                    distance_eval = -distance_to_goal(trajectory) * 1.0;
-                    collision_eval = distance_to_obs(trajectory) * 1000.0;
+                    heading_eval = -heading_to_path(trajectory.back(), path_idx) * alpha;
+                    distance_eval = -distance_to_path(trajectory.back(), path_idx) * beta;
                     speed_eval = (speed / max_speed_) * gamma;
-                    time_factor = compute_time_factor(target_time_, time_remaining, 1);
+                    collision_eval = distance_to_obs(trajectory) * 1000.0;
+                    if(collision_eval < 0)
+                    {
+                        break;
+                    }
+                    // time_factor = compute_time_factor(target_time_, time_remaining, 1);
 
                     score = heading_eval +
                             distance_eval +
                             collision_eval +
-                            speed_eval +
-                            time_factor;
+                            speed_eval;
 
                     if (score > best_score)
                     {
@@ -607,20 +725,19 @@ private:
                 }
             }
         }
-        RCLCPP_INFO(get_logger(), "v:%.2f, w:%.2f \nScore (%5.2f)\nAlpha (%5.2f) Heading (%5.2f)\nBeta (%5.2f) Dist (%5.2f)\nGamma (%5.2f) Speed (%5.2f)\nTime Factor (%5.2f) Remaining %.2f s",
+        RCLCPP_INFO(get_logger(), "v:%5.2f, w:%5.2f\nGD (%6.2f) - OD (%6.2f)\nAlpha (%5.2f)\nBeta (%5.2f)\nGamma (%5.2f)",
                     best_speed, best_turn,
-                    best_score,
-                    alpha, -heading_eval,
-                    beta, -distance_eval,
-                    gamma, speed_eval,
-                    time_factor, time_remaining);
+                    gd, od,
+                    alpha,
+                    beta,
+                    gamma);
 
         return make_pair(best_speed, best_turn);
     }
 
     void movement_loop()
     {
-        if (goal_reached_ || !odom_data_ || !scan_data_)
+        if (goal_reached_ || !odom_data_ || !scan_data_ || global_path_.empty())
         {
             return;
         }
@@ -629,7 +746,8 @@ private:
         {
             goal_reached_ = true;
             rclcpp::Time now = this->now();
-            double time_taken = (now - goal_start_time_).seconds();
+            // double time_taken = (now - goal_start_time_).seconds();
+            double time_taken = 0;
 
             RCLCPP_INFO(get_logger(), "Goal reached at (%.2f, %.2f)!", robot_posx, robot_posy);
             RCLCPP_INFO(get_logger(), "Time taken: %.2f seconds (target: %.2f seconds)",

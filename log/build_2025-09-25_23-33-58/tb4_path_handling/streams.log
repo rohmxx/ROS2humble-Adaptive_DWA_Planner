@@ -1,0 +1,31 @@
+[0.048s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_path_handling': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_path_handling -- -j12 -l12
+[0.112s] [35m[1mConsolidate compiler generated dependencies of target path_capture[0m
+[0.133s] [ 25%] [32mBuilding CXX object CMakeFiles/path_publish.dir/src/path_publish.cpp.o[0m
+[0.141s] [ 50%] [32mBuilding CXX object CMakeFiles/path_capture.dir/src/path_capture.cpp.o[0m
+[4.200s] [ 75%] [32m[1mLinking CXX executable path_publish[0m
+[4.416s] [ 75%] Built target path_publish
+[7.500s] [100%] [32m[1mLinking CXX executable path_capture[0m
+[7.867s] [100%] Built target path_capture
+[7.881s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_path_handling' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --build /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_path_handling -- -j12 -l12
+[7.883s] Invoking command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_path_handling': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_path_handling
+[7.892s] -- Install configuration: ""
+[7.892s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/lib/tb4_path_handling/path_capture
+[7.897s] -- Set runtime path of "/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/lib/tb4_path_handling/path_capture" to ""
+[7.897s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/lib/tb4_path_handling/path_publish
+[7.899s] -- Set runtime path of "/home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/lib/tb4_path_handling/path_publish" to ""
+[7.899s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/ament_index/resource_index/package_run_dependencies/tb4_path_handling
+[7.899s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/ament_index/resource_index/parent_prefix_path/tb4_path_handling
+[7.899s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/environment/ament_prefix_path.sh
+[7.899s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/environment/ament_prefix_path.dsv
+[7.899s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/environment/path.sh
+[7.899s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/environment/path.dsv
+[7.899s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/local_setup.bash
+[7.900s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/local_setup.sh
+[7.900s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/local_setup.zsh
+[7.900s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/local_setup.dsv
+[7.900s] -- Installing: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/package.dsv
+[7.900s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/ament_index/resource_index/packages/tb4_path_handling
+[7.900s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/cmake/tb4_path_handlingConfig.cmake
+[7.900s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/cmake/tb4_path_handlingConfig-version.cmake
+[7.900s] -- Up-to-date: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_path_handling/share/tb4_path_handling/package.xml
+[7.904s] Invoked command in '/home/rohmxx/Documents/dwa_nonholonomic/build/tb4_path_handling' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rohmxx/turtlebot4_ws/install/turtlebot4_tests:/home/rohmxx/turtlebot4_ws/install/turtlebot4_diagnostics:/home/rohmxx/turtlebot3_ws/install/turtlebot3_teleop:/home/rohmxx/turtlebot3_ws/install/turtlebot3_example:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_python_tutorials:/home/rohmxx/turtlebot4_tutorials/install/turtlebot4_openai_tutorials:/opt/ros/humble /usr/bin/cmake --install /home/rohmxx/Documents/dwa_nonholonomic/build/tb4_path_handling

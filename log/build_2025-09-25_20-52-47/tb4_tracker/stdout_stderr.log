@@ -1,0 +1,21 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/tb4_tracker.dir/src/tb4_tracker.cpp.o[0m
+[100%] [32m[1mLinking CXX executable tb4_tracker[0m
+[100%] Built target tb4_tracker
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/lib/tb4_tracker/tb4_tracker
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/ament_index/resource_index/package_run_dependencies/tb4_tracker
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/ament_index/resource_index/parent_prefix_path/tb4_tracker
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/environment/path.sh
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/environment/path.dsv
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/local_setup.bash
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/local_setup.sh
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/local_setup.zsh
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/local_setup.dsv
+-- Symlinking: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/package.dsv
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/ament_index/resource_index/packages/tb4_tracker
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/cmake/tb4_trackerConfig.cmake
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/cmake/tb4_trackerConfig-version.cmake
+-- Up-to-date symlink: /home/rohmxx/Documents/dwa_nonholonomic/install/tb4_tracker/share/tb4_tracker/package.xml
